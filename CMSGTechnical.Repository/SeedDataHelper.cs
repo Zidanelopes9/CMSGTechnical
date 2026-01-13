@@ -92,10 +92,13 @@ internal static class SeedDataHelper
             },
             new
             {
-                Id = id++, Order = 0,
+                Id = id++,
+                Order = 0,
                 Name = "Chocolate Cake",
+                Description = "Rich chocolate sponge cake with a smooth chocolate ganache.",
                 Price = 6.99m
-            }
+            }   
+
         );
     }
 }
